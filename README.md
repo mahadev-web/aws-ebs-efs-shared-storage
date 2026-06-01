@@ -44,7 +44,7 @@ Amazon EFS was mounted successfully on both EC2 instances using NFS.
 A file created from instance1 was immediately visible from instance2.
 ### EFS Mounted on Instance 1
 
-![EFS Mounted 1](screenshots/efs-mounted-instance.png)
+![EFS Mounted 1](screenshots/efs-mounted-instance2.png)
 
 ### EFS Mounted on Instance 2
 
